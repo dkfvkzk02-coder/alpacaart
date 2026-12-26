@@ -291,6 +291,51 @@ section{position:relative; padding:var(--pad) 0; scroll-margin-top:64px}
 .wq.pink span{color:#FFE3EF}
 @media (max-width:900px){ .wins-quick{grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px} .wq{padding:13px 14px 12px} .wq span{font-size:12.5px} }
 
+
+/* 2019~ 합격·수상 배지 보드 */
+.aboard{background:var(--ink); color:#fff; border-radius:28px; padding:clamp(18px,2.8vw,34px); position:relative; overflow:hidden; isolation:isolate}
+.aboard::before{content:''; position:absolute; z-index:-1; width:420px; height:420px; right:-130px; top:-170px; border-radius:50%; background:radial-gradient(circle, rgba(255,2,124,.55) 0%, rgba(255,2,124,0) 68%); pointer-events:none}
+.aboard::after{content:''; position:absolute; z-index:-1; width:300px; height:300px; left:-120px; bottom:-160px; border-radius:50%; background:radial-gradient(circle, rgba(255,230,0,.14) 0%, rgba(255,230,0,0) 70%); pointer-events:none}
+.aboard-top{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:0 0 clamp(18px,2.4vw,26px)}
+.abo-tile{border-radius:16px; padding:14px 16px 13px; min-width:0; background:var(--ink-2); border:1.5px solid rgba(255,255,255,.16)}
+.abo-tile b{display:block; font-family:var(--display); font-weight:400; font-size:clamp(28px,3.2vw,42px); line-height:1; color:var(--acid); letter-spacing:-.01em}
+.abo-tile b small{font-family:var(--body); font-weight:800; font-size:15px; color:#fff; margin-left:3px; letter-spacing:0}
+.abo-tile span{display:block; margin-top:5px; font-size:13px; font-weight:700; color:#D8D8E2; line-height:1.45; word-break:keep-all}
+.abo-tile.pink{background:var(--pink); border-color:var(--pink)}
+.abo-tile.pink span{color:#FFE3EF}
+.abo-tile.acid{background:var(--acid); border-color:var(--acid)}
+.abo-tile.acid b, .abo-tile.acid b small, .abo-tile.acid span{color:var(--ink)}
+.abo-group + .abo-group{margin-top:clamp(18px,2.4vw,26px); padding-top:clamp(16px,2.2vw,22px); border-top:1.5px dashed rgba(255,255,255,.22)}
+.abo-title{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; margin:0 0 12px; font-family:var(--display); font-weight:400; font-size:clamp(21px,2.5vw,29px); line-height:1.2; letter-spacing:-.01em; color:#fff}
+.abo-title small{font-family:var(--body); font-weight:800; font-size:13px; color:var(--acid); letter-spacing:0}
+.abo-cols{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+.abo-sub{background:rgba(255,255,255,.06); border:1.5px solid rgba(255,255,255,.14); border-radius:18px; padding:14px; min-width:0}
+.abo-sub-head{display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 0 10px; font-size:15px; font-weight:800; color:#fff; line-height:1.3; word-break:keep-all}
+.abo-sub-head em{flex:none; font-style:normal; font-family:var(--cond); font-weight:700; font-size:17px; letter-spacing:.04em; color:var(--acid); line-height:1}
+.abo-unis{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+.abo-uni{display:flex; align-items:center; justify-content:center; min-height:52px; padding:8px 6px; border-radius:12px; background:#fff; color:var(--ink); font-weight:800; font-size:clamp(15px,1.5vw,19px); letter-spacing:-.01em; line-height:1.2; text-align:center; white-space:nowrap; box-shadow:0 4px 0 var(--pink)}
+.abo-awards{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px}
+.abo-aw{display:flex; align-items:center; justify-content:space-between; gap:8px; min-height:56px; padding:9px 11px; border-radius:14px; background:#fff; color:var(--ink); min-width:0}
+.abo-aw b{font-size:15.5px; font-weight:800; letter-spacing:-.01em; line-height:1.3; white-space:nowrap}
+.abo-aw .awd-pill{flex:none; padding:3px 9px; font-size:12.5px}
+.abo-note{margin:14px 2px 0; font-size:12.5px; color:rgba(255,255,255,.75); line-height:1.6; word-break:keep-all}
+.abo-note b{color:var(--acid)}
+@media (max-width:960px){ .abo-awards{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:700px){
+  .abo-cols{grid-template-columns:1fr}
+  .abo-tile{padding:12px 11px 11px}
+  .abo-tile span{font-size:12px}
+  .abo-sub{padding:12px}
+  .abo-unis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .abo-uni{min-height:48px; font-size:16px}
+}
+@media (max-width:480px){
+  .aboard{border-radius:22px}
+  .abo-aw{padding:8px 9px; gap:5px; min-height:50px}
+  .abo-aw b{font-size:14px}
+  .abo-aw .awd-pill{font-size:11.5px; padding:3px 7px}
+  .abo-note{font-size:12px}
+}
 .wins-block{margin:0 0 clamp(34px,4.6vw,60px)}
 .wins-block:last-child{margin-bottom:0}
 .wb-head{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:8px 22px; margin:0 0 16px}
@@ -646,6 +691,39 @@ section{position:relative; padding:var(--pad) 0; scroll-margin-top:64px}
         <div class="wq" role="listitem"><b>84+</b><span>2018~ 누적 합격자</span></div>
       </div>
 
+      <!-- 2019~ 합격·수상 한눈에 (배지 보드) -->
+      <div class="wins-block">
+        <div class="wb-head">
+          <h3 class="wb-title"><span class="wb-no">2019~</span><span>합격·수상 한눈에</span></h3>
+          <p>2019년부터 지금까지 알파카 미술학원과 함께한 합격 대학 12곳과 실기대회 주요 수상 16개입니다.</p>
+        </div>
+        <div class="aboard">
+          <div class="aboard-top">
+            <div class="abo-tile pink"><b>6<small>곳</small></b><span>수도권 주요 대학</span></div>
+            <div class="abo-tile"><b>6<small>곳</small></b><span>지방 우수대학</span></div>
+            <div class="abo-tile acid"><b>16<small>개</small></b><span>실기대회 주요 수상</span></div>
+          </div>
+          <div class="abo-group">
+            <h4 class="abo-title"><span>합격 대학</span><small>12곳</small></h4>
+            <div class="abo-cols">
+              <div class="abo-sub">
+                <p class="abo-sub-head"><span>수도권 주요 대학</span><em>6곳</em></p>
+                <ul class="abo-unis" id="aboMetro"></ul>
+              </div>
+              <div class="abo-sub">
+                <p class="abo-sub-head"><span>지방 우수대학</span><em>6곳</em></p>
+                <ul class="abo-unis" id="aboRegion"></ul>
+              </div>
+            </div>
+          </div>
+          <div class="abo-group">
+            <h4 class="abo-title"><span>실기대회 주요 수상</span><small>16개 · 본상 13 · 특선 2 · 입선 1</small></h4>
+            <ul class="abo-awards" id="aboAwards"></ul>
+          </div>
+          <p class="abo-note">※ 알파카미술학원 (2019~) 누적 실적 자료에 기록된 그대로입니다. 이 중 <b>동덕여대 은상 · 영남대 특별상 · 영남대 장려상 · 동명대 은상</b> 4개는 2023·2026 블로그 글에서도 확인했습니다.</p>
+        </div>
+      </div>
+
       <!-- 01 수상작 5점 (2023·2026) -->
       <div class="wins-block">
         <div class="wb-head">
@@ -677,7 +755,7 @@ section{position:relative; padding:var(--pad) 0; scroll-margin-top:64px}
       <div class="wins-block">
         <div class="wb-head">
           <h3 class="wb-title"><span class="wb-no">03</span><span>누적 본상 실적</span></h3>
-          <p>알파카 미술학원의 대표 실기대회 본상 기록입니다. 특선·입선을 제외한 본상만 모았습니다.</p>
+          <p>2019~ 누적 본상 14개 가운데, 2023·2026 네이버 블로그 글로도 확인한 6건입니다.</p>
         </div>
         <div class="total-panel">
           <div class="total-top">
@@ -685,14 +763,9 @@ section{position:relative; padding:var(--pad) 0; scroll-margin-top:64px}
             <div class="tt"><b>6<small>건</small></b><span>2023·2026 블로그 검증 본상 · 4개 대학</span></div>
           </div>
           <div class="total-group">
-            <h4 class="tg-title">2019~ 누적 주요 본상 <small>13개 대표 수상 기준</small></h4>
-            <div class="legacy-grid" id="legacyGrid"></div>
-            <p class="tg-note">※ 2019~ 누적 대표 실적 포스터에 기록된 본상 13개입니다. ‘2023·2026 검증’ 4개는 해당 연도 블로그 글에서도 확인했습니다.</p>
-          </div>
-          <div class="total-group">
             <h4 class="tg-title">2023·2026 검증 본상 <small>6건 · 4개 대학</small></h4>
             <div class="vb-box" id="verifiedBonsang"></div>
-            <p class="tg-note">※ 2023·2026 네이버 블로그에 게시된 수상 내역에서 확인된 본상입니다. 계명대 금상(2026)이 더해져, 중복 수상을 제외한 누적 본상은 <b>14개</b>입니다. 같은 기간 블로그에서 확인된 전체 수상은 특선·입선 포함 48건(13개 대학)입니다.</p>
+            <p class="tg-note">※ 맨 위 <b>‘2019~ 합격·수상 한눈에’</b> 배지에 담은 대표 본상 13개(금상·은상·동상·우수상·특별상·장려상)에, 2023·2026 네이버 블로그 글로 확인된 계명대 금상(2026)이 더해져 중복 수상을 제외한 누적 본상은 <b>14개</b>입니다. 같은 기간 블로그에서 확인된 전체 수상은 특선·입선 포함 48건(13개 대학)입니다.</p>
           </div>
         </div>
       </div>
@@ -1039,23 +1112,19 @@ const AWARD_YEARS = [
     ] }
 ];
 
-/* 2019~ 누적 대표 실적 포스터(알파카미술학원 2019~)에 확인된 16개 수상 중 본상(특선·입선 제외) 13개.
+/* 2019~ 합격·수상 총정리 자료(알파카미술학원 2019~) — 합격 대학 12곳 + 실기대회 주요 수상 16개.
+   수상 16개 = 본상 13(금상·은상·동상·우수상·특별상·장려상) + 특선 2 + 입선 1.
    verified = 2023·2026 블로그 글에서도 확인된 수상 */
-const AWARD_LEGACY_BONSA = [
-  { uni:'대구대', a:'금상', verified:false },
-  { uni:'동명대', a:'금상', verified:false },
-  { uni:'동명대', a:'은상', verified:true },
-  { uni:'동명대', a:'특별상', verified:false },
-  { uni:'동명대', a:'장려상', verified:false },
-  { uni:'동덕여대', a:'은상', verified:true },
-  { uni:'동아대', a:'특별상', verified:false },
-  { uni:'동아대', a:'동상', verified:false },
-  { uni:'영남대', a:'우수상', verified:false },
-  { uni:'영남대', a:'특별상', verified:true },
-  { uni:'영남대', a:'장려상', verified:true },
-  { uni:'울산대', a:'동상', verified:false },
-  { uni:'대가대', a:'장려상', verified:false }
-];
+const AWARD_2019_BOARD = {
+  metro: ['건국대', '동덕여대', '경희대', '인하대', '단국대', '상명대'],
+  region: ['영남대', '계명대', '동아대', '울산대', '경성대', '대구대'],
+  awards: [
+    { uni:'동덕여대', a:'은상', verified:true }, { uni:'서울여대', a:'특선' }, { uni:'경희대', a:'특선' }, { uni:'한양대', a:'입선' },
+    { uni:'영남대', a:'우수상' }, { uni:'영남대', a:'특별상', verified:true }, { uni:'영남대', a:'장려상', verified:true }, { uni:'동아대', a:'동상' },
+    { uni:'동아대', a:'특별상' }, { uni:'울산대', a:'동상' }, { uni:'대구대', a:'금상' }, { uni:'대가대', a:'장려상' },
+    { uni:'동명대', a:'금상' }, { uni:'동명대', a:'은상', verified:true }, { uni:'동명대', a:'특별상' }, { uni:'동명대', a:'장려상' }
+  ]
+};
 
 /* 2023·2026 블로그 글에서 개별 확인된 본상 6건 (4개 대학) */
 const AWARD_VERIFIED_BONSA = [
@@ -1208,14 +1277,14 @@ function renderWins(){
   const y26 = AWARD_YEARS.find(y => y.year === '2026'), y23 = AWARD_YEARS.find(y => y.year === '2023');
   if (panels && y26) panels.innerHTML = awardPanelBoxHtml(y26);
   if (foldBody && y23) foldBody.innerHTML = awardPanelBoxHtml(y23);
-  const legacy = $('#legacyGrid');
-  if (legacy) {
-    legacy.innerHTML = AWARD_LEGACY_BONSA.map(l => `
-      <div class="lg${l.verified ? ' verified' : ''}">
-        <span class="awd-pill ${awardPillClass(l.a)}">${esc(l.a)}</span>
-        <span><b>${esc(l.uni)}</b><small>${l.verified ? '2023·2026 검증' : '2019~ 누적'}</small></span>
-      </div>`).join('');
-  }
+  const aboMetro = $('#aboMetro'), aboRegion = $('#aboRegion'), aboAwards = $('#aboAwards');
+  if (aboMetro) aboMetro.innerHTML = AWARD_2019_BOARD.metro.map(u => `<li class="abo-uni">${esc(u)}</li>`).join('');
+  if (aboRegion) aboRegion.innerHTML = AWARD_2019_BOARD.region.map(u => `<li class="abo-uni">${esc(u)}</li>`).join('');
+  if (aboAwards) aboAwards.innerHTML = AWARD_2019_BOARD.awards.map(a => `
+    <li class="abo-aw">
+      <b>${esc(a.uni)}</b>
+      <span class="awd-pill ${awardPillClass(a.a)}">${esc(a.a)}</span>
+    </li>`).join('');
   const vb = $('#verifiedBonsang');
   if (vb) {
     vb.innerHTML = AWARD_VERIFIED_BONSA.map(g => `
